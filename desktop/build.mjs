@@ -129,7 +129,7 @@ const artifacts = await builder({
     // upload with each release; latest-mac.yml / latest-linux.yml in CI) and
     // app-update.yml into the app, which electron-updater reads. Nothing is
     // uploaded from here.
-    publish: { provider: 'github', owner: 'whatmekota', repo: 'playhound', releaseType: 'release' },
+    publish: { provider: 'github', owner: 'tastyseekin', repo: 'playhound', releaseType: 'release' },
     win: {
       icon: icons.ico,
       // Unsigned: a personal build. SmartScreen will ask once on first run.

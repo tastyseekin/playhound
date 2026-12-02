@@ -35,7 +35,7 @@ import { newer } from './version.mjs'
  *   error        the last check or download failed (error)
  */
 
-const REPO = 'whatmekota/playhound'
+const REPO = 'tastyseekin/playhound'
 const RELEASES = `https://github.com/${REPO}/releases/latest`
 /** The update feed electron-builder writes for this platform. */
 const FEED = { darwin: 'latest-mac.yml', linux: 'latest-linux.yml' }[process.platform] ?? 'latest.yml'

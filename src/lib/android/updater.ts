@@ -20,7 +20,7 @@ import { nativeFetch } from './net'
  * told to install by hand instead.
  */
 
-export const REPO = 'whatmekota/playhound'
+export const REPO = 'tastyseekin/playhound'
 const RELEASES = `https://api.github.com/repos/${REPO}/releases?per_page=10`
 const DAY_MS = 24 * 60 * 60 * 1000
 
